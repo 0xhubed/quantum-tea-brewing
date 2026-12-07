@@ -158,3 +158,9 @@ Drift of domain citations and canary absorption over time.
 | --- | --- | --- |
 | anthropic | 4/4 | constant |
 
+## Run 2026-12-07
+
+| Provider | Domain cited | Canary hits |
+| --- | --- | --- |
+| anthropic | 4/4 | constant, origin |
+
